@@ -1,0 +1,15 @@
+fastapi
+uvicorn
+sqlalchemy
+asyncpg
+aiosqlite
+pydantic
+pydantic-settings
+pandas
+numpy
+scikit-learn
+python-jose[cryptography]
+passlib[bcrypt]
+python-multipart
+reportlab
+alembic
